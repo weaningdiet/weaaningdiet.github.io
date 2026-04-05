@@ -71,9 +71,6 @@
         
         <header class="bg-white/95 backdrop-blur-md border-b border-slate-100 px-6 py-4 z-20 flex justify-between items-center shrink-0 pt-safe">
             <div class="flex items-center gap-3" onclick="switchTab('home')">
-                <div class="w-10 h-10 bg-gradient-to-br from-primary-500 to-primary-700 rounded-xl flex items-center justify-center text-white shadow-lg shadow-primary-500/30 cursor-pointer">
-                    <i data-lucide="utensils-crossed" class="w-5 h-5"></i>
-                </div>
                 <div>
                     <h1 class="text-lg font-bold text-slate-900 leading-tight">WeanWise</h1>
                     <p id="header-subtitle" class="text-[10px] text-slate-500 font-semibold tracking-wide">Complete Weaning Guide</p>
@@ -420,14 +417,6 @@
                              <p class="text-xs text-slate-500 line-clamp-1 font-medium">${STORE.lang === 'ta' ? 'இரும்புச்சத்து நிறைந்த முதல் உணவு' : 'Iron-rich first food'}</p>
                          </div>
                          <div class="w-10 h-10 bg-slate-50 rounded-full flex items-center justify-center"><i data-lucide="chevron-right" class="w-5 h-5 text-slate-400"></i></div>
-                    </div>
-
-                    <div onclick="switchTab('feedback')" class="bg-amber-50 border border-amber-100 rounded-3xl p-5 flex gap-4 items-center card-hover cursor-pointer">
-                        <div class="bg-amber-100 p-2 rounded-xl"><i data-lucide="star" class="text-amber-600 w-5 h-5 fill-current"></i></div>
-                        <div>
-                            <h3 class="font-bold text-amber-900 text-sm">${t('feedback_card_title')}</h3>
-                            <p class="text-xs text-amber-700/80 font-bold mt-0.5">${t('feedback_card_desc')}</p>
-                        </div>
                     </div>
                 </div>
             `;
